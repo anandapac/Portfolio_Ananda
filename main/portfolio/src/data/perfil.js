@@ -1,5 +1,5 @@
 export const perfil = {
-    nome: 'Ananda Santos Paciência',
+    nome: 'Ananda Paciência',
     usuario: 'Ananda',
     cargo: 'Estudante',
     cidade: 'Cruz das Almas',
