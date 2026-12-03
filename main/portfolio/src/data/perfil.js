@@ -3,8 +3,8 @@ export const perfil = {
     usuario: 'Ananda',
     cargo: 'Estudante',
     cidade: 'Cruz das Almas',
-    email: 'ananda@gmail.com',
-    resumo: 'Estou aprendendo blablablabla',
+    email: 'anandapaciencia2017@gmail.com',
+    resumo: 'Técnica em Informática e graduanda em Engenharia de Computação.',
     habilidades:[
         'HTML',
         'CSS',
@@ -13,8 +13,9 @@ export const perfil = {
         'JavaScript',
         'React',
         'Git'
+   
     ],
-    bio: 'Comecei a programar na Residência em TIC e descobri que gosto de transformar ideias em páginas que as pessoas realmente usam. Hoje estudo HTML, CSS, JavaScript e React, e meu objetivo é conseguir o primeiro estágio na área.',
+    bio: 'Atualmente estou me aprofundando em desenvolvimento web frontend. A partir da Residência em TIC descobri que gosto de transformar ideias em páginas que as pessoas realmente usam. Hoje estudo HTML, CSS, JavaScript e React, e meu objetivo é conseguir o primeiro estágio na área.',
     habilidades: ['HTML', 'CSS', 'Bootstrap', 'JavaScript', 'React', 'Git'],
     formacao: [
     {
@@ -25,16 +26,9 @@ export const perfil = {
         'Formação em desenvolvimento web com HTML, CSS, JavaScript, Git e React, sempre construindo projetos.',
     },
     {
-      id: 2,
-      curso: 'Lógica de programação com Python',
-      local: 'Curso online · 2025',
-      descricao:
-        'Meu primeiro contato com programação: variáveis, condições, repetições e pequenos jogos no terminal.',
-    },
-    {
       id: 3,
       curso: 'Ensino médio',
-      local: 'Escola estadual · 2024',
+      local: 'Instituto Federal de Educação, Ciẽncia e Tecnologia· 2021-2025',
       descricao:
         'Onde comecei a me interessar por tecnologia, nas aulas de informática.',
     },

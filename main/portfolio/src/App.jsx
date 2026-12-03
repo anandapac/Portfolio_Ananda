@@ -1,4 +1,5 @@
 import Header from "./components/Header/Header.jsx"
+import { useEffect } from 'react'
 import { perfil } from "./data/perfil.js"
 import { projetos } from './data/projeto.js'
 import { coresDasTecnologias } from './data/tecnologias.js'
@@ -12,7 +13,12 @@ import Icone from './components/Icone/Icone.jsx'
 import Formacao from './components/Formacao/Formacao.jsx'
 import ListaProjetos from './components/ListaProjetos/ListaProjetos.jsx'
 
+
 function App() {
+    useEffect(() => {
+    document.title = `${perfil.nome} · Portfólio`
+  }, [])
+  
   return (
     <>
     <Header usuario={perfil.usuario}/>
