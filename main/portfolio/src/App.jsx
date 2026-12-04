@@ -57,6 +57,12 @@ function App() {
 
         <Secao id="formacao" alternada>
           <p className="etiqueta-secao">02 / formação</p>
+          <img
+            src="/totoro2.svg"
+            alt=""
+            aria-hidden="true"
+            className="poeirinhas"
+          />
           <h2 className="secao__titulo">Onde estudei</h2>
           <Formacao itens={perfil.formacao} />
         </Secao>
