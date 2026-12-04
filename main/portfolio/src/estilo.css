@@ -85,12 +85,12 @@
   --texto: #e6eaf2;
   /* TEXTO UM POUCO MAIS APAGADO QUE --texto. Mudar altera só: a frase de resumo
      do Hero (hero__resumo) e o conteúdo aberto de cada item da Formacao. */
-  --texto-suave: #c3ccdc;
+  --texto-suave: #c3ccdce7;
   /* TEXTO SECUNDÁRIO (cinza). Mudar altera: descrição dos cartões
      (CardProjeto), cargo do Hero, rótulos pequenos (rotulo), links do menu
      (Header), textos do rodapé (Footer), subtítulo do CabecalhoPagina, contador
      de resultados da ListaProjetos e o ícone do acordeão. */
-  --texto-fraco: #9aa6bc;
+  --texto-fraco: #d6dbe3;
 
   /* ---- COR PRINCIPAL (teal) E BOTÕES ---- */
   /* COR PRINCIPAL (teal). É a forma mais rápida de mudar a "cara" do site.
@@ -156,12 +156,12 @@
   /* ---- DECORAÇÕES DE FUNDO ---- */
   /* COR DO BRILHO no canto do topo. Mudar altera o degradê (da cor até --fundo)
      do Hero (aula 29), do CabecalhoPagina e da NotFound (aula 32). */
-  --degrade-hero: #10303a;
+  --degrade-hero: #e71cd629;
   /* COR DO "</>" GIGANTE quase invisível no fundo do Hero (Hero, aula 29). */
-  --glifo: rgba(94, 234, 212, 0.05);
+  --glifo: rgba(217, 0, 241, 0.597);
   /* FUNDO DO BLOCO "VAMOS CONVERSAR" (chamada da Home, aula 30). No tema claro
      continua escuro de propósito, para o texto branco ler bem. */
-  --contato-fundo: #10303a;
+  --contato-fundo: #5e007dda;
 
   /* ---- ETIQUETAS (Badge) ---- */
   /* ETIQUETA TEAL: cor do texto. Mudar altera o texto das etiquetas com
@@ -182,7 +182,7 @@
      (Badge, aula 29). Em data/tecnologias.js, CSS. */
   --etiqueta-violeta-cor: #c4b5fd;
   /* ETIQUETA VIOLETA: cor da borda (Badge com cor="violeta", aula 29). */
-  --etiqueta-violeta-borda: rgba(196, 181, 253, 0.45);
+  --etiqueta-violeta-borda: rgba(195, 181, 253, 0.426);
   /* ETIQUETA VIOLETA: cor do fundo (Badge com cor="violeta", aula 29). */
   --etiqueta-violeta-fundo: rgba(196, 181, 253, 0.1);
   /* ETIQUETA NEUTRA: cor do texto. Mudar altera as etiquetas sem cor definida
@@ -199,18 +199,18 @@
   /* SOMBRA DOS CARTÕES. Mudar altera a sombra de baixo de: Card/CardProjeto
      (aula 29), Formacao, painel de filtros, formulário do Contato, cartões do
      ProjetoDetalhe, Carregando e o trecho de código da NotFound. */
-  --sombra-cartao: 0 24px 60px -28px rgba(0, 0, 0, 0.65);
+  --sombra-cartao: 0 24px 60px -28px rgba(201, 29, 231, 0.65);
   /* BRILHO (halo teal) em volta de blocos de destaque. Mudar altera: bloco
      "Vamos conversar" (chamada da Home) e cartões com cartao--brilho (Contato,
      ProjetoDetalhe). A janela de código do Hero tem o mesmo brilho, mas com cor
      fixa. */
-  --brilho: 0 0 0 1px rgba(94, 234, 212, 0.22),
-    0 30px 70px -30px rgba(94, 234, 212, 0.4);
+  --brilho: 0 0 0 1px rgba(219, 19, 222, 0.22),
+    0 30px 70px -30px rgba(239, 22, 221, 0.4);
   /* BRILHO EM VOLTA DO BOTÃO PRIMÁRIO. Mudar altera a luz embaixo de: botão
      primário (Button, Hero...), filtro ativo (FiltroTecnologias) e botão de
      topo (BotaoTopo). */
-  --brilho-botao: 0 0 0 1px rgba(94, 234, 212, 0.35),
-    0 16px 40px -18px rgba(94, 234, 212, 0.55);
+  --brilho-botao: 0 0 0 1px rgba(255, 0, 234, 0.35),
+    0 16px 40px -18px rgba(236, 255, 252, 0.55);
 }
 
 /* Mesmas variáveis do tema escuro, só com valores para fundo claro: o papel de cada
@@ -225,10 +225,10 @@
   --cabecalho-fundo: rgba(244, 251, 250, 0.92);
 
   /* ---- CORES DE TEXTO ---- */
-  --titulo: #0b1f24;
+  --titulo: #240b24;
   --texto: #1e3a40;
-  --texto-suave: #2d4a50;
-  --texto-fraco: #466468;
+  --texto-suave: #4f2d50;
+  --texto-fraco: #68465f;
 
   /* ---- COR PRINCIPAL (teal) E BOTÕES ---- */
   /* --destaque: no claro é um teal um pouco mais forte, para aparecer no fundo branco */
@@ -238,11 +238,11 @@
   --destaque-texto: #f700ff;
   /* --botao-texto: texto escuro sobre o teal */
   --botao-texto: #ae1bc2;
-  --destaque-suave: rgba(45, 212, 191, 0.18);
+  --destaque-suave: rgba(255, 255, 255, 0.18);
   --destaque-borda: rgba(255, 0, 242, 0.4);
 
   /* ---- BORDAS ---- */
-  --borda: rgba(15, 59, 64, 0.12);
+  --borda: rgba(64, 15, 60, 0.12);
   --borda-forte: rgba(15, 59, 64, 0.22);
 
   /* ---- ERRO (vermelho) ---- */
@@ -263,8 +263,8 @@
   --contato-fundo: #1c0f40;
 
   /* ---- ETIQUETAS (Badge) ---- */
-  --etiqueta-teal-cor: #0f766e;
-  --etiqueta-teal-borda: rgba(15, 118, 110, 0.35);
+  --etiqueta-teal-cor: #ffffff;
+  --etiqueta-teal-borda: rgb(238, 255, 5);
   --etiqueta-teal-fundo: rgba(45, 212, 191, 0.18);
   --etiqueta-ambar-cor: #7a4b00;
   --etiqueta-ambar-borda: rgba(180, 120, 0, 0.35);
@@ -273,7 +273,7 @@
   --etiqueta-violeta-borda: rgba(109, 40, 217, 0.3);
   --etiqueta-violeta-fundo: rgba(139, 92, 246, 0.14);
   --etiqueta-neutra-cor: #1e3a40;
-  --etiqueta-neutra-borda: rgba(15, 59, 64, 0.22);
+  --etiqueta-neutra-borda: rgba(77, 255, 0, 0.22);
   --etiqueta-neutra-fundo: rgba(15, 59, 64, 0.04);
 
   /* ---- SOMBRAS E BRILHOS ---- */
@@ -1234,11 +1234,11 @@ main > .secao:last-child {
   flex: 1 1 360px;
   min-width: 0;
   overflow: hidden;
-  background: #121826;
+  background: #130d21;
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 20px;
-  box-shadow: 0 0 0 1px rgba(94, 234, 212, 0.22),
-    0 30px 70px -30px rgba(94, 234, 212, 0.4);
+  box-shadow: 0 0 0 1px rgba(218, 9, 241, 0.22),
+    0 30px 70px -30px rgba(222, 233, 231, 0.4);
 }
 
 /* .janela__topo
@@ -1249,7 +1249,7 @@ main > .secao:last-child {
   align-items: center;
   gap: 8px;
   padding: 14px 18px;
-  background: #151c2c;
+  background: #1d1433;
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   font-family: var(--fonte-codigo);
   font-size: 0.8125rem;
